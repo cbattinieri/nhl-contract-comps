@@ -2,7 +2,7 @@
   "meta": {
     "faClassYear": 2026,
     "mode": "extension_eligible",
-    "generatedAt": "2026-12-13T23:28:56.028947",
+    "generatedAt": "2026-12-15T04:27:32.773302",
     "signedCount": 32,
     "pendingCount": 58,
     "currentCap": 104000000
@@ -364,16 +364,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482731": [
@@ -1613,12 +1603,12 @@
         {
           "season": 20262027,
           "age": 0,
-          "gp": 31,
+          "gp": 32,
           "points": 0,
           "ppg": 0.0,
           "evPoints": 0,
           "evPPG": 0.0,
-          "toi": 7.56
+          "toi": 7.48
         }
       ],
       "compCareers": {
@@ -3003,16 +2993,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -3433,16 +3413,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -3917,16 +3887,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -4884,14 +4844,14 @@
       "ppg": 0.0,
       "evPoints": 0,
       "toi": 9.31,
-      "careerGP": 38,
+      "careerGP": 39,
       "careerPoints": 0,
       "careerEVPoints": 0,
       "careerPPG": 0.0,
       "careerEVPPG": 0.0,
-      "careerTOI": 11.59,
-      "careerGPPct": 11.59,
-      "seasonNo": 4,
+      "careerTOI": 10.88,
+      "careerGPPct": 9.51,
+      "seasonNo": 5,
       "signed": false,
       "actualContract": null,
       "estimatedCapHitPct": 0.95,
@@ -4902,11 +4862,11 @@
       "aavHigh": 1040000,
       "estimateStd": 0.05,
       "compWeights": [
-        0.222,
-        0.2073,
+        0.2213,
+        0.207,
+        0.1944,
         0.1942,
-        0.194,
-        0.1825
+        0.1831
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -5124,11 +5084,11 @@
         }
       ],
       "compDistances": [
-        66.3713,
-        71.0754,
-        75.8572,
-        75.9316,
-        80.7109
+        68.6326,
+        73.3502,
+        78.1243,
+        78.1881,
+        82.9644
       ],
       "career": [
         {
@@ -5140,6 +5100,16 @@
           "evPoints": 0,
           "evPPG": 0.0,
           "toi": 7.03
+        },
+        {
+          "season": 20142015,
+          "age": 0,
+          "gp": 1,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "evPPG": 0.0,
+          "toi": 8.03
         },
         {
           "season": 20182019,
@@ -7727,16 +7697,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482731": [
@@ -8104,16 +8064,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -9433,16 +9383,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -11331,16 +11271,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -14298,16 +14228,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8481719": [
@@ -15293,14 +15213,14 @@
       "ppg": 0.0,
       "evPoints": 0,
       "toi": 4.12,
-      "careerGP": 30,
+      "careerGP": 5,
       "careerPoints": 0,
       "careerEVPoints": 0,
       "careerPPG": 0.0,
       "careerEVPPG": 0.0,
-      "careerTOI": 5.54,
-      "careerGPPct": 18.29,
-      "seasonNo": 2,
+      "careerTOI": 4.12,
+      "careerGPPct": 6.1,
+      "seasonNo": 1,
       "signed": false,
       "actualContract": null,
       "estimatedCapHitPct": 0.92,
@@ -15311,11 +15231,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.3574,
-        0.2309,
-        0.1587,
-        0.1528,
-        0.1002
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -15361,74 +15281,6 @@
         }
       ],
       "comps": [
-        {
-          "playerId": 8480021,
-          "name": "Jack Studnicka",
-          "position": "Center",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 0,
-          "ufaYear": 2026,
-          "height": "73",
-          "weight": "187",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 19,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 7.1,
-          "careerGP": 19,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 7.1,
-          "careerGPPct": 23.17,
-          "seasonNo": 1
-        },
-        {
-          "playerId": 8480326,
-          "name": "Sheldon Dries",
-          "position": "Center",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 0,
-          "ufaYear": 2021,
-          "height": "70",
-          "weight": "185",
-          "shoots": "L",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 5,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.97,
-          "careerGP": 13,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 7.22,
-          "careerGPPct": 5.28,
-          "seasonNo": 3
-        },
         {
           "playerId": 8478967,
           "name": "Lane Pederson",
@@ -15498,6 +15350,74 @@
           "seasonNo": 2
         },
         {
+          "playerId": 8480326,
+          "name": "Sheldon Dries",
+          "position": "Center",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2021,
+          "height": "70",
+          "weight": "185",
+          "shoots": "L",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 5,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.97,
+          "careerGP": 13,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 7.22,
+          "careerGPPct": 5.28,
+          "seasonNo": 3
+        },
+        {
+          "playerId": 8480021,
+          "name": "Jack Studnicka",
+          "position": "Center",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2026,
+          "height": "73",
+          "weight": "187",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 19,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 7.1,
+          "careerGP": 19,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 7.1,
+          "careerGPPct": 23.17,
+          "seasonNo": 1
+        },
+        {
           "playerId": 8479772,
           "name": "Zack MacEwen",
           "position": "Winger",
@@ -15533,23 +15453,13 @@
         }
       ],
       "compDistances": [
-        11.7912,
-        18.2499,
-        26.5494,
-        27.584,
-        42.0356
+        0.0,
+        2.5828,
+        8.5654,
+        15.0,
+        30.8082
       ],
       "career": [
-        {
-          "season": 20212022,
-          "age": 0,
-          "gp": 25,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "evPPG": 0.0,
-          "toi": 6.96
-        },
         {
           "season": 20252026,
           "age": 0,
@@ -15562,26 +15472,38 @@
         }
       ],
       "compCareers": {
-        "8480021": [
+        "8478967": [
           {
             "season": 20252026,
             "age": 0,
-            "gp": 19,
+            "gp": 5,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 7.1
+            "toi": 8.86
+          }
+        ],
+        "8482652": [
+          {
+            "season": 20212022,
+            "age": 0,
+            "gp": 1,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 8.78
           },
           {
-            "season": 20262027,
+            "season": 20252026,
             "age": 0,
             "gp": 3,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 8.8
+            "toi": 9.5
           }
         ],
         "8480326": [
@@ -15616,38 +15538,26 @@
             "toi": 6.97
           }
         ],
-        "8478967": [
+        "8480021": [
           {
             "season": 20252026,
             "age": 0,
-            "gp": 5,
+            "gp": 19,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 8.86
-          }
-        ],
-        "8482652": [
-          {
-            "season": 20212022,
-            "age": 0,
-            "gp": 1,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 8.78
+            "toi": 7.1
           },
           {
-            "season": 20252026,
+            "season": 20262027,
             "age": 0,
             "gp": 3,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 9.5
+            "toi": 8.8
           }
         ],
         "8479772": [
@@ -17410,16 +17320,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482731": [
@@ -18710,16 +18610,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -20806,16 +20696,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -21580,16 +21460,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -22460,16 +22330,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [
@@ -23281,16 +23141,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8481719": [
@@ -23644,16 +23494,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 17.63
-          },
-          {
-            "season": 20262027,
-            "age": 0,
-            "gp": 8,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 13.68
           }
         ],
         "8482174": [

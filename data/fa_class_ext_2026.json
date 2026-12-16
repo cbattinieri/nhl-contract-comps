@@ -2,7 +2,7 @@
   "meta": {
     "faClassYear": 2026,
     "mode": "extension_eligible",
-    "generatedAt": "2026-12-16T03:27:31.522437",
+    "generatedAt": "2026-12-16T18:38:44.078005",
     "signedCount": 32,
     "pendingCount": 58,
     "currentCap": 104000000
@@ -1341,11 +1341,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.9239,
-        0.0268,
-        0.0228,
-        0.0206,
-        0.006
+        0.9149,
+        0.0259,
+        0.0219,
+        0.0198,
+        0.0176
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -1534,7 +1534,7 @@
           "positionGroup": "Forward",
           "signingStatus": "UFA",
           "contractYear": 20252026,
-          "age": 29,
+          "age": 0,
           "ufaYear": 2024,
           "height": "76",
           "weight": "236",
@@ -1563,11 +1563,11 @@
         }
       ],
       "compDistances": [
-        0.2099,
-        7.2498,
-        8.5208,
-        9.4255,
-        32.5077
+        0.2083,
+        7.3707,
+        8.7109,
+        9.6457,
+        10.8332
       ],
       "career": [
         {
@@ -1603,12 +1603,12 @@
         {
           "season": 20262027,
           "age": 0,
-          "gp": 32,
+          "gp": 33,
           "points": 0,
           "ppg": 0.0,
           "evPoints": 0,
           "evPPG": 0.0,
-          "toi": 7.48
+          "toi": 7.52
         }
       ],
       "compCareers": {
@@ -1703,7 +1703,7 @@
         "8479772": [
           {
             "season": 20252026,
-            "age": 29,
+            "age": 0,
             "gp": 3,
             "points": 0,
             "ppg": 0.0,
@@ -2263,11 +2263,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.6296,
-        0.2108,
-        0.0893,
-        0.0484,
-        0.0218
+        0.5283,
+        0.1799,
+        0.1761,
+        0.075,
+        0.0406
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -2382,6 +2382,40 @@
           "seasonNo": 2
         },
         {
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.33,
+          "careerGP": 3,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
+          "seasonNo": 1
+        },
+        {
           "playerId": 8480326,
           "name": "Sheldon Dries",
           "position": "Center",
@@ -2448,48 +2482,14 @@
           "careerTOI": 7.1,
           "careerGPPct": 23.17,
           "seasonNo": 1
-        },
-        {
-          "playerId": 8479772,
-          "name": "Zack MacEwen",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 29,
-          "ufaYear": 2024,
-          "height": "76",
-          "weight": "236",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.33,
-          "careerGP": 3,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 6.33,
-          "careerGPPct": 3.66,
-          "seasonNo": 1
         }
       ],
       "compDistances": [
-        1.0714,
-        3.1994,
-        7.5506,
-        13.9285,
-        30.9012
+        1.0955,
+        3.2172,
+        3.2864,
+        7.713,
+        14.2407
       ],
       "career": [
         {
@@ -2548,6 +2548,18 @@
             "toi": 9.5
           }
         ],
+        "8479772": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 6.33
+          }
+        ],
         "8480326": [
           {
             "season": 20192020,
@@ -2600,18 +2612,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 8.8
-          }
-        ],
-        "8479772": [
-          {
-            "season": 20252026,
-            "age": 29,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 6.33
           }
         ]
       },
@@ -4021,14 +4021,14 @@
       "ppg": 0.0,
       "evPoints": 0,
       "toi": 8.93,
-      "careerGP": 3,
-      "careerPoints": 0,
-      "careerEVPoints": 0,
-      "careerPPG": 0.0,
-      "careerEVPPG": 0.0,
-      "careerTOI": 8.93,
-      "careerGPPct": 3.66,
-      "seasonNo": 1,
+      "careerGP": 14,
+      "careerPoints": 1,
+      "careerEVPoints": 1,
+      "careerPPG": 0.07,
+      "careerEVPPG": 0.07,
+      "careerTOI": 9.75,
+      "careerGPPct": 8.54,
+      "seasonNo": 2,
       "signed": false,
       "actualContract": null,
       "estimatedCapHitPct": 0.92,
@@ -4039,11 +4039,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.4461,
-        0.3771,
-        0.0899,
-        0.0558,
-        0.0311
+        0.3046,
+        0.2226,
+        0.1679,
+        0.1594,
+        0.1455
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -4089,74 +4089,6 @@
         }
       ],
       "comps": [
-        {
-          "playerId": 8478967,
-          "name": "Lane Pederson",
-          "position": "Center",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 0,
-          "ufaYear": 2025,
-          "height": "73",
-          "weight": "198",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 5,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 8.86,
-          "careerGP": 5,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 8.86,
-          "careerGPPct": 6.1,
-          "seasonNo": 1
-        },
-        {
-          "playerId": 8482652,
-          "name": "Walker Duehr",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 0,
-          "ufaYear": 2025,
-          "height": "74",
-          "weight": "209",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 9.5,
-          "careerGP": 4,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 9.14,
-          "careerGPPct": 2.44,
-          "seasonNo": 2
-        },
         {
           "playerId": 8480326,
           "name": "Sheldon Dries",
@@ -4226,13 +4158,81 @@
           "seasonNo": 1
         },
         {
+          "playerId": 8478967,
+          "name": "Lane Pederson",
+          "position": "Center",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2025,
+          "height": "73",
+          "weight": "198",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 5,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 8.86,
+          "careerGP": 5,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 8.86,
+          "careerGPPct": 6.1,
+          "seasonNo": 1
+        },
+        {
+          "playerId": 8482652,
+          "name": "Walker Duehr",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2025,
+          "height": "74",
+          "weight": "209",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 9.5,
+          "careerGP": 4,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 9.14,
+          "careerGPPct": 2.44,
+          "seasonNo": 2
+        },
+        {
           "playerId": 8479772,
           "name": "Zack MacEwen",
           "position": "Winger",
           "positionGroup": "Forward",
           "signingStatus": "UFA",
           "contractYear": 20252026,
-          "age": 29,
+          "age": 0,
           "ufaYear": 2024,
           "height": "76",
           "weight": "236",
@@ -4261,13 +4261,23 @@
         }
       ],
       "compDistances": [
-        2.1429,
-        2.5353,
-        10.6285,
-        17.1429,
-        30.7335
+        6.5746,
+        8.9962,
+        11.9317,
+        12.5668,
+        13.7675
       ],
       "career": [
+        {
+          "season": 20172018,
+          "age": 0,
+          "gp": 11,
+          "points": 1,
+          "ppg": 0.09,
+          "evPoints": 1,
+          "evPPG": 0.09,
+          "toi": 10.56
+        },
         {
           "season": 20252026,
           "age": 0,
@@ -4280,40 +4290,6 @@
         }
       ],
       "compCareers": {
-        "8478967": [
-          {
-            "season": 20252026,
-            "age": 0,
-            "gp": 5,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 8.86
-          }
-        ],
-        "8482652": [
-          {
-            "season": 20212022,
-            "age": 0,
-            "gp": 1,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 8.78
-          },
-          {
-            "season": 20252026,
-            "age": 0,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 9.5
-          }
-        ],
         "8480326": [
           {
             "season": 20192020,
@@ -4368,10 +4344,44 @@
             "toi": 8.8
           }
         ],
+        "8478967": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 5,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 8.86
+          }
+        ],
+        "8482652": [
+          {
+            "season": 20212022,
+            "age": 0,
+            "gp": 1,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 8.78
+          },
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 9.5
+          }
+        ],
         "8479772": [
           {
             "season": 20252026,
-            "age": 29,
+            "age": 0,
             "gp": 3,
             "points": 0,
             "ppg": 0.0,
@@ -5991,56 +6001,56 @@
       "seasonNo": 4,
       "signed": false,
       "actualContract": null,
-      "estimatedCapHitPct": 0.93,
-      "estimatedAAV": 967200,
-      "ciLow": 0.91,
-      "ciHigh": 0.94,
-      "aavLow": 946400,
-      "aavHigh": 977600,
-      "estimateStd": 0.02,
+      "estimatedCapHitPct": 0.92,
+      "estimatedAAV": 956800,
+      "ciLow": 0.92,
+      "ciHigh": 0.92,
+      "aavLow": 956800,
+      "aavHigh": 956800,
+      "estimateStd": 0.0,
       "compWeights": [
-        0.3056,
-        0.23,
-        0.1728,
-        0.1679,
-        0.1237
+        0.2943,
+        0.2214,
+        0.1663,
+        0.1616,
+        0.1565
       ],
       "avgCompTerm": 2.0,
       "termTable": [
         {
           "term": 1,
-          "capHitPct": 0.99,
-          "aav": 1029600
+          "capHitPct": 0.98,
+          "aav": 1019200
         },
         {
           "term": 2,
-          "capHitPct": 0.93,
-          "aav": 967200
+          "capHitPct": 0.92,
+          "aav": 956800
         },
         {
           "term": 3,
-          "capHitPct": 0.87,
-          "aav": 904800
+          "capHitPct": 0.86,
+          "aav": 894400
         },
         {
           "term": 4,
-          "capHitPct": 0.81,
-          "aav": 842400
+          "capHitPct": 0.8,
+          "aav": 832000
         },
         {
           "term": 5,
-          "capHitPct": 0.75,
-          "aav": 780000
+          "capHitPct": 0.74,
+          "aav": 769600
         },
         {
           "term": 6,
-          "capHitPct": 0.69,
-          "aav": 717600
+          "capHitPct": 0.68,
+          "aav": 707200
         },
         {
           "term": 7,
-          "capHitPct": 0.63,
-          "aav": 655200
+          "capHitPct": 0.62,
+          "aav": 644800
         },
         {
           "term": 8,
@@ -6186,46 +6196,46 @@
           "seasonNo": 2
         },
         {
-          "playerId": 8476952,
-          "name": "Dominic Toninato",
-          "position": "Center",
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
           "positionGroup": "Forward",
           "signingStatus": "UFA",
-          "contractYear": 20242025,
-          "age": 31,
-          "ufaYear": 2021,
-          "height": "74",
-          "weight": "201",
-          "shoots": "L",
-          "draftOverall": 126,
-          "draftBucket": 5,
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
           "term": 2,
-          "value": 1700000,
-          "aav": 850000,
-          "capHitPct": 0.97,
-          "gp": 5,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
           "goals": 0,
           "assists": 0,
           "points": 0,
           "ppg": 0.0,
           "evPoints": 0,
-          "toi": 8.26,
-          "careerGP": 5,
+          "toi": 6.33,
+          "careerGP": 3,
           "careerPoints": 0,
           "careerEVPoints": 0,
           "careerPPG": 0.0,
           "careerEVPPG": 0.0,
-          "careerTOI": 8.26,
-          "careerGPPct": 6.1,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
           "seasonNo": 1
         }
       ],
       "compDistances": [
-        19.0539,
-        25.3153,
-        33.7027,
-        34.6827,
-        47.0659
+        19.4858,
+        25.9063,
+        34.4869,
+        35.4944,
+        36.6526
       ],
       "career": [
         {
@@ -6368,16 +6378,16 @@
             "toi": 9.5
           }
         ],
-        "8476952": [
+        "8479772": [
           {
-            "season": 20242025,
-            "age": 31,
-            "gp": 5,
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 8.26
+            "toi": 6.33
           }
         ]
       },
@@ -6944,11 +6954,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.7709,
-        0.0822,
-        0.0677,
-        0.0613,
-        0.0179
+        0.7445,
+        0.0794,
+        0.065,
+        0.0588,
+        0.0523
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -7137,7 +7147,7 @@
           "positionGroup": "Forward",
           "signingStatus": "UFA",
           "contractYear": 20252026,
-          "age": 29,
+          "age": 0,
           "ufaYear": 2024,
           "height": "76",
           "weight": "236",
@@ -7166,11 +7176,11 @@
         }
       ],
       "compDistances": [
-        0.7561,
-        7.0885,
-        8.607,
-        9.5091,
-        32.5388
+        0.7683,
+        7.206,
+        8.7978,
+        9.7304,
+        10.9289
       ],
       "career": [
         {
@@ -7296,7 +7306,7 @@
         "8479772": [
           {
             "season": 20252026,
-            "age": 29,
+            "age": 0,
             "gp": 3,
             "points": 0,
             "ppg": 0.0,
@@ -8698,29 +8708,29 @@
       "ppg": 0.0,
       "evPoints": 0,
       "toi": 8.81,
-      "careerGP": 8,
+      "careerGP": 4,
       "careerPoints": 0,
       "careerEVPoints": 0,
       "careerPPG": 0.0,
       "careerEVPPG": 0.0,
-      "careerTOI": 8.07,
+      "careerTOI": 8.81,
       "careerGPPct": 4.88,
-      "seasonNo": 2,
+      "seasonNo": 1,
       "signed": false,
       "actualContract": null,
       "estimatedCapHitPct": 1.0,
       "estimatedAAV": 1040000,
-      "ciLow": 0.93,
-      "ciHigh": 1.06,
-      "aavLow": 967200,
-      "aavHigh": 1102400,
-      "estimateStd": 0.07,
+      "ciLow": 0.95,
+      "ciHigh": 1.05,
+      "aavLow": 988000,
+      "aavHigh": 1092000,
+      "estimateStd": 0.05,
       "compWeights": [
-        0.2,
-        0.2,
-        0.2,
-        0.2,
-        0.2
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "avgCompTerm": 2.6,
       "termTable": [
@@ -8954,23 +8964,13 @@
         }
       ],
       "compDistances": [
-        440.5022,
-        440.5061,
-        440.5061,
-        440.5093,
-        440.5093
+        0.0,
+        1.2089,
+        1.2089,
+        1.8133,
+        1.8133
       ],
       "career": [
-        {
-          "season": 20242025,
-          "age": 0,
-          "gp": 4,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "evPPG": 0.0,
-          "toi": 7.34
-        },
         {
           "season": 20252026,
           "age": 0,
@@ -8980,6 +8980,16 @@
           "evPoints": 0,
           "evPPG": 0.0,
           "toi": 8.81
+        },
+        {
+          "season": 20262027,
+          "age": 0,
+          "gp": 4,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "evPPG": 0.0,
+          "toi": 9.12
         }
       ],
       "compCareers": {
@@ -9533,11 +9543,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.4594,
-        0.3472,
-        0.1101,
-        0.0572,
-        0.0261
+        0.3842,
+        0.2861,
+        0.1925,
+        0.0902,
+        0.047
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -9652,6 +9662,40 @@
           "seasonNo": 2
         },
         {
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.33,
+          "careerGP": 3,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
+          "seasonNo": 1
+        },
+        {
           "playerId": 8480326,
           "name": "Sheldon Dries",
           "position": "Center",
@@ -9718,48 +9762,14 @@
           "careerTOI": 7.1,
           "careerGPPct": 23.17,
           "seasonNo": 1
-        },
-        {
-          "playerId": 8479772,
-          "name": "Zack MacEwen",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 29,
-          "ufaYear": 2024,
-          "height": "76",
-          "weight": "236",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.33,
-          "careerGP": 3,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 6.33,
-          "careerGPPct": 3.66,
-          "seasonNo": 1
         }
       ],
       "compDistances": [
-        1.7544,
-        2.3212,
-        7.3221,
-        14.0884,
-        30.9265
+        1.7601,
+        2.3632,
+        3.5135,
+        7.4931,
+        14.3933
       ],
       "career": [
         {
@@ -9818,6 +9828,18 @@
             "toi": 9.5
           }
         ],
+        "8479772": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 6.33
+          }
+        ],
         "8480326": [
           {
             "season": 20192020,
@@ -9870,18 +9892,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 8.8
-          }
-        ],
-        "8479772": [
-          {
-            "season": 20252026,
-            "age": 29,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 6.33
           }
         ]
       },
@@ -9965,71 +9975,71 @@
       "ppg": 0.0,
       "evPoints": 0,
       "toi": 10.62,
-      "careerGP": 13,
-      "careerPoints": 0,
-      "careerEVPoints": 0,
-      "careerPPG": 0.0,
-      "careerEVPPG": 0.0,
-      "careerTOI": 14.02,
-      "careerGPPct": 5.28,
-      "seasonNo": 3,
+      "careerGP": 27,
+      "careerPoints": 1,
+      "careerEVPoints": 1,
+      "careerPPG": 0.04,
+      "careerEVPPG": 0.04,
+      "careerTOI": 14.44,
+      "careerGPPct": 8.23,
+      "seasonNo": 4,
       "signed": false,
       "actualContract": null,
-      "estimatedCapHitPct": 0.94,
-      "estimatedAAV": 977600,
+      "estimatedCapHitPct": 0.95,
+      "estimatedAAV": 988000,
       "ciLow": 0.9,
-      "ciHigh": 0.99,
+      "ciHigh": 1.0,
       "aavLow": 936000,
-      "aavHigh": 1029600,
-      "estimateStd": 0.04,
+      "aavHigh": 1040000,
+      "estimateStd": 0.05,
       "compWeights": [
-        0.36,
-        0.2121,
-        0.1543,
-        0.1536,
-        0.12
+        0.2354,
+        0.2104,
+        0.1903,
+        0.1903,
+        0.1736
       ],
       "avgCompTerm": 2.0,
       "termTable": [
         {
           "term": 1,
-          "capHitPct": 1.0,
-          "aav": 1040000
+          "capHitPct": 1.01,
+          "aav": 1050400
         },
         {
           "term": 2,
-          "capHitPct": 0.94,
-          "aav": 977600
+          "capHitPct": 0.95,
+          "aav": 988000
         },
         {
           "term": 3,
-          "capHitPct": 0.88,
-          "aav": 915200
+          "capHitPct": 0.89,
+          "aav": 925600
         },
         {
           "term": 4,
-          "capHitPct": 0.82,
-          "aav": 852800
+          "capHitPct": 0.83,
+          "aav": 863200
         },
         {
           "term": 5,
-          "capHitPct": 0.76,
-          "aav": 790400
+          "capHitPct": 0.77,
+          "aav": 800800
         },
         {
           "term": 6,
-          "capHitPct": 0.7,
-          "aav": 728000
+          "capHitPct": 0.71,
+          "aav": 738400
         },
         {
           "term": 7,
-          "capHitPct": 0.64,
-          "aav": 665600
+          "capHitPct": 0.65,
+          "aav": 676000
         },
         {
           "term": 8,
-          "capHitPct": 0.61,
-          "aav": 634400
+          "capHitPct": 0.62,
+          "aav": 644800
         }
       ],
       "comps": [
@@ -10102,40 +10112,6 @@
           "seasonNo": 1
         },
         {
-          "playerId": 8482067,
-          "name": "Connor Mackey",
-          "position": "Defense",
-          "positionGroup": "Defense",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 0,
-          "ufaYear": 2024,
-          "height": "74",
-          "weight": "201",
-          "shoots": "L",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1875000,
-          "aav": 937500,
-          "capHitPct": 0.98,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 12.78,
-          "careerGP": 6,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 15.12,
-          "careerGPPct": 2.44,
-          "seasonNo": 3
-        },
-        {
           "playerId": 8478452,
           "name": "Caleb Jones",
           "position": "Defense",
@@ -10168,6 +10144,40 @@
           "careerTOI": 12.57,
           "careerGPPct": 7.32,
           "seasonNo": 1
+        },
+        {
+          "playerId": 8482067,
+          "name": "Connor Mackey",
+          "position": "Defense",
+          "positionGroup": "Defense",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "74",
+          "weight": "201",
+          "shoots": "L",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1875000,
+          "aav": 937500,
+          "capHitPct": 0.98,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 12.78,
+          "careerGP": 6,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 15.12,
+          "careerGPPct": 2.44,
+          "seasonNo": 3
         },
         {
           "playerId": 8477463,
@@ -10205,11 +10215,11 @@
         }
       ],
       "compDistances": [
-        7.1804,
-        12.1888,
-        16.7516,
-        16.8329,
-        21.5441
+        40.0288,
+        44.7894,
+        49.5231,
+        49.5251,
+        54.2859
       ],
       "career": [
         {
@@ -10221,6 +10231,16 @@
           "evPoints": 0,
           "evPPG": 0.0,
           "toi": 15.33
+        },
+        {
+          "season": 20172018,
+          "age": 0,
+          "gp": 14,
+          "points": 1,
+          "ppg": 0.07,
+          "evPoints": 1,
+          "evPPG": 0.07,
+          "toi": 15.71
         },
         {
           "season": 20242025,
@@ -10288,6 +10308,18 @@
             "toi": 13.78
           }
         ],
+        "8478452": [
+          {
+            "season": 20242025,
+            "age": 0,
+            "gp": 6,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 12.57
+          }
+        ],
         "8482067": [
           {
             "season": 20232024,
@@ -10328,18 +10360,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 4.75
-          }
-        ],
-        "8478452": [
-          {
-            "season": 20242025,
-            "age": 0,
-            "gp": 6,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 12.57
           }
         ],
         "8477463": [
@@ -10476,13 +10496,13 @@
       "positionGroup": "Forward",
       "signingStatus": "UFA",
       "contractYear": 20252026,
-      "age": 31,
+      "age": 0,
       "ufaYear": 2022,
       "height": "75",
       "weight": "223",
       "shoots": "R",
-      "draftOverall": 74,
-      "draftBucket": 5,
+      "draftOverall": 999,
+      "draftBucket": 6,
       "term": 1,
       "value": 0,
       "aav": 0,
@@ -10504,132 +10524,64 @@
       "seasonNo": 2,
       "signed": false,
       "actualContract": null,
-      "estimatedCapHitPct": 0.95,
-      "estimatedAAV": 988000,
+      "estimatedCapHitPct": 0.92,
+      "estimatedAAV": 956800,
       "ciLow": 0.92,
-      "ciHigh": 0.98,
+      "ciHigh": 0.92,
       "aavLow": 956800,
-      "aavHigh": 1019200,
-      "estimateStd": 0.03,
+      "aavHigh": 956800,
+      "estimateStd": 0.0,
       "compWeights": [
-        0.5933,
-        0.3096,
-        0.0327,
-        0.0327,
-        0.0317
+        0.4297,
+        0.2892,
+        0.1869,
+        0.0608,
+        0.0335
       ],
       "avgCompTerm": 2.0,
       "termTable": [
         {
           "term": 1,
-          "capHitPct": 1.01,
-          "aav": 1050400
+          "capHitPct": 0.98,
+          "aav": 1019200
         },
         {
           "term": 2,
-          "capHitPct": 0.95,
-          "aav": 988000
+          "capHitPct": 0.92,
+          "aav": 956800
         },
         {
           "term": 3,
-          "capHitPct": 0.89,
-          "aav": 925600
+          "capHitPct": 0.86,
+          "aav": 894400
         },
         {
           "term": 4,
-          "capHitPct": 0.83,
-          "aav": 863200
+          "capHitPct": 0.8,
+          "aav": 832000
         },
         {
           "term": 5,
-          "capHitPct": 0.77,
-          "aav": 800800
+          "capHitPct": 0.74,
+          "aav": 769600
         },
         {
           "term": 6,
-          "capHitPct": 0.71,
-          "aav": 738400
+          "capHitPct": 0.68,
+          "aav": 707200
         },
         {
           "term": 7,
-          "capHitPct": 0.65,
-          "aav": 676000
+          "capHitPct": 0.62,
+          "aav": 644800
         },
         {
           "term": 8,
-          "capHitPct": 0.62,
-          "aav": 644800
+          "capHitPct": 0.6,
+          "aav": 624000
         }
       ],
       "comps": [
-        {
-          "playerId": 8476952,
-          "name": "Dominic Toninato",
-          "position": "Center",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20242025,
-          "age": 31,
-          "ufaYear": 2021,
-          "height": "74",
-          "weight": "201",
-          "shoots": "L",
-          "draftOverall": 126,
-          "draftBucket": 5,
-          "term": 2,
-          "value": 1700000,
-          "aav": 850000,
-          "capHitPct": 0.97,
-          "gp": 5,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 8.26,
-          "careerGP": 5,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 8.26,
-          "careerGPPct": 6.1,
-          "seasonNo": 1
-        },
-        {
-          "playerId": 8479772,
-          "name": "Zack MacEwen",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 29,
-          "ufaYear": 2024,
-          "height": "76",
-          "weight": "236",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.33,
-          "careerGP": 3,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 6.33,
-          "careerGPPct": 3.66,
-          "seasonNo": 1
-        },
         {
           "playerId": 8482652,
           "name": "Walker Duehr",
@@ -10699,6 +10651,40 @@
           "seasonNo": 1
         },
         {
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.33,
+          "careerGP": 3,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
+          "seasonNo": 1
+        },
+        {
           "playerId": 8480326,
           "name": "Sheldon Dries",
           "position": "Center",
@@ -10731,19 +10717,53 @@
           "careerTOI": 7.22,
           "careerGPPct": 5.28,
           "seasonNo": 3
+        },
+        {
+          "playerId": 8480021,
+          "name": "Jack Studnicka",
+          "position": "Center",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2026,
+          "height": "73",
+          "weight": "187",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 19,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 7.1,
+          "careerGP": 19,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 7.1,
+          "careerGPPct": 23.17,
+          "seasonNo": 1
         }
       ],
       "compDistances": [
-        1.8124,
-        3.4736,
-        32.8746,
-        32.9031,
-        33.8987
+        1.2097,
+        1.7973,
+        2.7814,
+        8.5507,
+        15.5077
       ],
       "career": [
         {
           "season": 20232024,
-          "age": 29,
+          "age": 0,
           "gp": 2,
           "points": 0,
           "ppg": 0.0,
@@ -10753,7 +10773,7 @@
         },
         {
           "season": 20252026,
-          "age": 31,
+          "age": 0,
           "gp": 3,
           "points": 0,
           "ppg": 0.0,
@@ -10763,30 +10783,6 @@
         }
       ],
       "compCareers": {
-        "8476952": [
-          {
-            "season": 20242025,
-            "age": 31,
-            "gp": 5,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 8.26
-          }
-        ],
-        "8479772": [
-          {
-            "season": 20252026,
-            "age": 29,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 6.33
-          }
-        ],
         "8482652": [
           {
             "season": 20212022,
@@ -10821,6 +10817,18 @@
             "toi": 8.86
           }
         ],
+        "8479772": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 6.33
+          }
+        ],
         "8480326": [
           {
             "season": 20192020,
@@ -10851,6 +10859,28 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 6.97
+          }
+        ],
+        "8480021": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 19,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 7.1
+          },
+          {
+            "season": 20262027,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 8.8
           }
         ]
       },
@@ -11801,11 +11831,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.5973,
-        0.2754,
-        0.0667,
-        0.0398,
-        0.0208
+        0.3768,
+        0.3768,
+        0.1791,
+        0.0421,
+        0.0251
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -11851,6 +11881,40 @@
         }
       ],
       "comps": [
+        {
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.33,
+          "careerGP": 3,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
+          "seasonNo": 1
+        },
         {
           "playerId": 8478967,
           "name": "Lane Pederson",
@@ -11986,48 +12050,14 @@
           "careerTOI": 7.1,
           "careerGPPct": 23.17,
           "seasonNo": 1
-        },
-        {
-          "playerId": 8479772,
-          "name": "Zack MacEwen",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 29,
-          "ufaYear": 2024,
-          "height": "76",
-          "weight": "236",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.33,
-          "careerGP": 3,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 6.33,
-          "careerGPPct": 3.66,
-          "seasonNo": 1
         }
       ],
       "compDistances": [
-        1.0715,
-        2.3241,
-        9.5926,
-        16.0714,
-        30.7522
+        1.0955,
+        1.0955,
+        2.3053,
+        9.8066,
+        16.4316
       ],
       "career": [
         {
@@ -12052,6 +12082,18 @@
         }
       ],
       "compCareers": {
+        "8479772": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 6.33
+          }
+        ],
         "8478967": [
           {
             "season": 20252026,
@@ -12138,18 +12180,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 8.8
-          }
-        ],
-        "8479772": [
-          {
-            "season": 20252026,
-            "age": 29,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 6.33
           }
         ]
       },
@@ -12233,14 +12263,14 @@
       "ppg": 0.0,
       "evPoints": 0,
       "toi": 7.19,
-      "careerGP": 2,
-      "careerPoints": 0,
-      "careerEVPoints": 0,
-      "careerPPG": 0.0,
-      "careerEVPPG": 0.0,
-      "careerTOI": 7.19,
-      "careerGPPct": 2.44,
-      "seasonNo": 1,
+      "careerGP": 13,
+      "careerPoints": 1,
+      "careerEVPoints": 1,
+      "careerPPG": 0.08,
+      "careerEVPPG": 0.08,
+      "careerTOI": 9.93,
+      "careerGPPct": 7.93,
+      "seasonNo": 2,
       "signed": false,
       "actualContract": null,
       "estimatedCapHitPct": 0.92,
@@ -12251,11 +12281,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.3981,
-        0.3867,
-        0.1065,
-        0.0682,
-        0.0404
+        0.3019,
+        0.2002,
+        0.1763,
+        0.1692,
+        0.1524
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -12301,74 +12331,6 @@
         }
       ],
       "comps": [
-        {
-          "playerId": 8482652,
-          "name": "Walker Duehr",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 0,
-          "ufaYear": 2025,
-          "height": "74",
-          "weight": "209",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 9.5,
-          "careerGP": 4,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 9.14,
-          "careerGPPct": 2.44,
-          "seasonNo": 2
-        },
-        {
-          "playerId": 8478967,
-          "name": "Lane Pederson",
-          "position": "Center",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 0,
-          "ufaYear": 2025,
-          "height": "73",
-          "weight": "198",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 5,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 8.86,
-          "careerGP": 5,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 8.86,
-          "careerGPPct": 6.1,
-          "seasonNo": 1
-        },
         {
           "playerId": 8480326,
           "name": "Sheldon Dries",
@@ -12438,13 +12400,81 @@
           "seasonNo": 1
         },
         {
+          "playerId": 8478967,
+          "name": "Lane Pederson",
+          "position": "Center",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2025,
+          "height": "73",
+          "weight": "198",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 5,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 8.86,
+          "careerGP": 5,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 8.86,
+          "careerGPPct": 6.1,
+          "seasonNo": 1
+        },
+        {
+          "playerId": 8482652,
+          "name": "Walker Duehr",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2025,
+          "height": "74",
+          "weight": "209",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 9.5,
+          "careerGP": 4,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 9.14,
+          "careerGPPct": 2.44,
+          "seasonNo": 2
+        },
+        {
           "playerId": 8479772,
           "name": "Zack MacEwen",
           "position": "Winger",
           "positionGroup": "Forward",
           "signingStatus": "UFA",
           "contractYear": 20252026,
-          "age": 29,
+          "age": 0,
           "ufaYear": 2024,
           "height": "76",
           "weight": "236",
@@ -12473,13 +12503,23 @@
         }
       ],
       "compDistances": [
-        3.1226,
-        3.2143,
-        11.6708,
-        18.2143,
-        30.7522
+        6.5457,
+        9.8724,
+        11.2121,
+        11.6768,
+        12.9671
       ],
       "career": [
+        {
+          "season": 20182019,
+          "age": 0,
+          "gp": 11,
+          "points": 1,
+          "ppg": 0.09,
+          "evPoints": 1,
+          "evPPG": 0.09,
+          "toi": 12.67
+        },
         {
           "season": 20252026,
           "age": 0,
@@ -12492,40 +12532,6 @@
         }
       ],
       "compCareers": {
-        "8482652": [
-          {
-            "season": 20212022,
-            "age": 0,
-            "gp": 1,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 8.78
-          },
-          {
-            "season": 20252026,
-            "age": 0,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 9.5
-          }
-        ],
-        "8478967": [
-          {
-            "season": 20252026,
-            "age": 0,
-            "gp": 5,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 8.86
-          }
-        ],
         "8480326": [
           {
             "season": 20192020,
@@ -12580,10 +12586,44 @@
             "toi": 8.8
           }
         ],
+        "8478967": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 5,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 8.86
+          }
+        ],
+        "8482652": [
+          {
+            "season": 20212022,
+            "age": 0,
+            "gp": 1,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 8.78
+          },
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 9.5
+          }
+        ],
         "8479772": [
           {
             "season": 20252026,
-            "age": 29,
+            "age": 0,
             "gp": 3,
             "points": 0,
             "ppg": 0.0,
@@ -13484,11 +13524,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.63,
-        0.2393,
-        0.0672,
-        0.0407,
-        0.0228
+        0.4674,
+        0.273,
+        0.1797,
+        0.0497,
+        0.0301
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -13567,6 +13607,40 @@
           "careerTOI": 9.14,
           "careerGPPct": 2.44,
           "seasonNo": 2
+        },
+        {
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.33,
+          "careerGP": 3,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
+          "seasonNo": 1
         },
         {
           "playerId": 8478967,
@@ -13669,48 +13743,14 @@
           "careerTOI": 7.1,
           "careerGPPct": 23.17,
           "seasonNo": 1
-        },
-        {
-          "playerId": 8479772,
-          "name": "Zack MacEwen",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 29,
-          "ufaYear": 2024,
-          "height": "76",
-          "weight": "236",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.33,
-          "careerGP": 3,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 6.33,
-          "careerGPPct": 3.66,
-          "seasonNo": 1
         }
       ],
       "compDistances": [
-        1.1166,
-        2.9395,
-        10.4628,
-        17.2974,
-        30.7964
+        1.1392,
+        1.9506,
+        2.9634,
+        10.7083,
+        17.6753
       ],
       "career": [
         {
@@ -13755,6 +13795,18 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 9.5
+          }
+        ],
+        "8479772": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 6.33
           }
         ],
         "8478967": [
@@ -13821,18 +13873,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 8.8
-          }
-        ],
-        "8479772": [
-          {
-            "season": 20252026,
-            "age": 29,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 6.33
           }
         ]
       },
@@ -14344,11 +14384,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.3167,
-        0.2689,
-        0.252,
-        0.1198,
-        0.0425
+        0.2741,
+        0.2345,
+        0.2181,
+        0.1693,
+        0.104
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -14497,6 +14537,40 @@
           "seasonNo": 2
         },
         {
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.33,
+          "careerGP": 3,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
+          "seasonNo": 1
+        },
+        {
           "playerId": 8480021,
           "name": "Jack Studnicka",
           "position": "Center",
@@ -14529,48 +14603,14 @@
           "careerTOI": 7.1,
           "careerGPPct": 23.17,
           "seasonNo": 1
-        },
-        {
-          "playerId": 8479772,
-          "name": "Zack MacEwen",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 29,
-          "ufaYear": 2024,
-          "height": "76",
-          "weight": "236",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.33,
-          "careerGP": 3,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 6.33,
-          "careerGPPct": 3.66,
-          "seasonNo": 1
         }
       ],
       "compDistances": [
-        4.2288,
-        4.9813,
-        5.3143,
-        11.1831,
-        31.4925
+        4.3247,
+        5.0548,
+        5.4367,
+        7.0015,
+        11.4042
       ],
       "career": [
         {
@@ -14661,6 +14701,18 @@
             "toi": 9.5
           }
         ],
+        "8479772": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 6.33
+          }
+        ],
         "8480021": [
           {
             "season": 20252026,
@@ -14681,18 +14733,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 8.8
-          }
-        ],
-        "8479772": [
-          {
-            "season": 20252026,
-            "age": 29,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 6.33
           }
         ]
       },
@@ -15243,14 +15283,14 @@
       "ppg": 0.0,
       "evPoints": 0,
       "toi": 4.12,
-      "careerGP": 5,
+      "careerGP": 30,
       "careerPoints": 0,
       "careerEVPoints": 0,
       "careerPPG": 0.0,
       "careerEVPPG": 0.0,
-      "careerTOI": 4.12,
-      "careerGPPct": 6.1,
-      "seasonNo": 1,
+      "careerTOI": 5.54,
+      "careerGPPct": 18.29,
+      "seasonNo": 2,
       "signed": false,
       "actualContract": null,
       "estimatedCapHitPct": 0.92,
@@ -15261,11 +15301,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        1.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        0.3415,
+        0.2206,
+        0.1516,
+        0.1459,
+        0.1404
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -15311,6 +15351,74 @@
         }
       ],
       "comps": [
+        {
+          "playerId": 8480021,
+          "name": "Jack Studnicka",
+          "position": "Center",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2026,
+          "height": "73",
+          "weight": "187",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 19,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 7.1,
+          "careerGP": 19,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 7.1,
+          "careerGPPct": 23.17,
+          "seasonNo": 1
+        },
+        {
+          "playerId": 8480326,
+          "name": "Sheldon Dries",
+          "position": "Center",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2021,
+          "height": "70",
+          "weight": "185",
+          "shoots": "L",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 5,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.97,
+          "careerGP": 13,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 7.22,
+          "careerGPPct": 5.28,
+          "seasonNo": 3
+        },
         {
           "playerId": 8478967,
           "name": "Lane Pederson",
@@ -15380,81 +15488,13 @@
           "seasonNo": 2
         },
         {
-          "playerId": 8480326,
-          "name": "Sheldon Dries",
-          "position": "Center",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 0,
-          "ufaYear": 2021,
-          "height": "70",
-          "weight": "185",
-          "shoots": "L",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 5,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.97,
-          "careerGP": 13,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 7.22,
-          "careerGPPct": 5.28,
-          "seasonNo": 3
-        },
-        {
-          "playerId": 8480021,
-          "name": "Jack Studnicka",
-          "position": "Center",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 0,
-          "ufaYear": 2026,
-          "height": "73",
-          "weight": "187",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 19,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 7.1,
-          "careerGP": 19,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 7.1,
-          "careerGPPct": 23.17,
-          "seasonNo": 1
-        },
-        {
           "playerId": 8479772,
           "name": "Zack MacEwen",
           "position": "Winger",
           "positionGroup": "Forward",
           "signingStatus": "UFA",
           "contractYear": 20252026,
-          "age": 29,
+          "age": 0,
           "ufaYear": 2024,
           "height": "76",
           "weight": "236",
@@ -15483,13 +15523,23 @@
         }
       ],
       "compDistances": [
-        0.0,
-        2.5828,
-        8.5654,
-        15.0,
-        30.8082
+        12.057,
+        18.6677,
+        27.1626,
+        28.2224,
+        29.3401
       ],
       "career": [
+        {
+          "season": 20212022,
+          "age": 0,
+          "gp": 25,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "evPPG": 0.0,
+          "toi": 6.96
+        },
         {
           "season": 20252026,
           "age": 0,
@@ -15502,38 +15552,26 @@
         }
       ],
       "compCareers": {
-        "8478967": [
+        "8480021": [
           {
             "season": 20252026,
             "age": 0,
-            "gp": 5,
+            "gp": 19,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 8.86
-          }
-        ],
-        "8482652": [
-          {
-            "season": 20212022,
-            "age": 0,
-            "gp": 1,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 8.78
+            "toi": 7.1
           },
           {
-            "season": 20252026,
+            "season": 20262027,
             "age": 0,
             "gp": 3,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 9.5
+            "toi": 8.8
           }
         ],
         "8480326": [
@@ -15568,32 +15606,44 @@
             "toi": 6.97
           }
         ],
-        "8480021": [
+        "8478967": [
           {
             "season": 20252026,
             "age": 0,
-            "gp": 19,
+            "gp": 5,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 7.1
+            "toi": 8.86
+          }
+        ],
+        "8482652": [
+          {
+            "season": 20212022,
+            "age": 0,
+            "gp": 1,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 8.78
           },
           {
-            "season": 20262027,
+            "season": 20252026,
             "age": 0,
             "gp": 3,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 8.8
+            "toi": 9.5
           }
         ],
         "8479772": [
           {
             "season": 20252026,
-            "age": 29,
+            "age": 0,
             "gp": 3,
             "points": 0,
             "ppg": 0.0,
@@ -16189,56 +16239,56 @@
       "seasonNo": 2,
       "signed": false,
       "actualContract": null,
-      "estimatedCapHitPct": 0.93,
-      "estimatedAAV": 967200,
-      "ciLow": 0.91,
-      "ciHigh": 0.94,
-      "aavLow": 946400,
-      "aavHigh": 977600,
-      "estimateStd": 0.02,
+      "estimatedCapHitPct": 0.92,
+      "estimatedAAV": 956800,
+      "ciLow": 0.92,
+      "ciHigh": 0.92,
+      "aavLow": 956800,
+      "aavHigh": 956800,
+      "estimateStd": 0.0,
       "compWeights": [
-        0.3245,
-        0.23,
-        0.1681,
-        0.1625,
-        0.1149
+        0.3114,
+        0.2207,
+        0.1613,
+        0.1559,
+        0.1508
       ],
       "avgCompTerm": 2.0,
       "termTable": [
         {
           "term": 1,
-          "capHitPct": 0.99,
-          "aav": 1029600
+          "capHitPct": 0.98,
+          "aav": 1019200
         },
         {
           "term": 2,
-          "capHitPct": 0.93,
-          "aav": 967200
+          "capHitPct": 0.92,
+          "aav": 956800
         },
         {
           "term": 3,
-          "capHitPct": 0.87,
-          "aav": 904800
+          "capHitPct": 0.86,
+          "aav": 894400
         },
         {
           "term": 4,
-          "capHitPct": 0.81,
-          "aav": 842400
+          "capHitPct": 0.8,
+          "aav": 832000
         },
         {
           "term": 5,
-          "capHitPct": 0.75,
-          "aav": 780000
+          "capHitPct": 0.74,
+          "aav": 769600
         },
         {
           "term": 6,
-          "capHitPct": 0.69,
-          "aav": 717600
+          "capHitPct": 0.68,
+          "aav": 707200
         },
         {
           "term": 7,
-          "capHitPct": 0.63,
-          "aav": 655200
+          "capHitPct": 0.62,
+          "aav": 644800
         },
         {
           "term": 8,
@@ -16384,46 +16434,46 @@
           "seasonNo": 2
         },
         {
-          "playerId": 8476952,
-          "name": "Dominic Toninato",
-          "position": "Center",
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
           "positionGroup": "Forward",
           "signingStatus": "UFA",
-          "contractYear": 20242025,
-          "age": 31,
-          "ufaYear": 2021,
-          "height": "74",
-          "weight": "201",
-          "shoots": "L",
-          "draftOverall": 126,
-          "draftBucket": 5,
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
           "term": 2,
-          "value": 1700000,
-          "aav": 850000,
-          "capHitPct": 0.97,
-          "gp": 5,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
           "goals": 0,
           "assists": 0,
           "points": 0,
           "ppg": 0.0,
           "evPoints": 0,
-          "toi": 8.26,
-          "careerGP": 5,
+          "toi": 6.33,
+          "careerGP": 3,
           "careerPoints": 0,
           "careerEVPoints": 0,
           "careerPPG": 0.0,
           "careerEVPPG": 0.0,
-          "careerTOI": 8.26,
-          "careerGPPct": 6.1,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
           "seasonNo": 1
         }
       ],
       "compDistances": [
-        15.9374,
-        22.4908,
-        30.7687,
-        31.8317,
-        45.0115
+        16.3055,
+        23.0067,
+        31.481,
+        32.5681,
+        33.6609
       ],
       "career": [
         {
@@ -16536,16 +16586,16 @@
             "toi": 9.5
           }
         ],
-        "8476952": [
+        "8479772": [
           {
-            "season": 20242025,
-            "age": 31,
-            "gp": 5,
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
             "points": 0,
             "ppg": 0.0,
             "evPoints": 0,
             "evPPG": 0.0,
-            "toi": 8.26
+            "toi": 6.33
           }
         ]
       },
@@ -19629,11 +19679,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.4461,
-        0.3771,
-        0.0899,
-        0.0558,
-        0.0311
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -19679,6 +19729,40 @@
         }
       ],
       "comps": [
+        {
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.33,
+          "careerGP": 3,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
+          "seasonNo": 1
+        },
         {
           "playerId": 8478967,
           "name": "Lane Pederson",
@@ -19814,48 +19898,14 @@
           "careerTOI": 7.1,
           "careerGPPct": 23.17,
           "seasonNo": 1
-        },
-        {
-          "playerId": 8479772,
-          "name": "Zack MacEwen",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 29,
-          "ufaYear": 2024,
-          "height": "76",
-          "weight": "236",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.33,
-          "careerGP": 3,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 6.33,
-          "careerGPPct": 3.66,
-          "seasonNo": 1
         }
       ],
       "compDistances": [
-        2.1429,
-        2.5353,
-        10.6285,
-        17.1429,
-        30.7335
+        0.0,
+        2.1909,
+        2.5291,
+        10.8678,
+        17.5271
       ],
       "career": [
         {
@@ -19880,6 +19930,18 @@
         }
       ],
       "compCareers": {
+        "8479772": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 6.33
+          }
+        ],
         "8478967": [
           {
             "season": 20252026,
@@ -19966,18 +20028,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 8.8
-          }
-        ],
-        "8479772": [
-          {
-            "season": 20252026,
-            "age": 29,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 6.33
           }
         ]
       },
@@ -21696,11 +21746,11 @@
       "aavHigh": 956800,
       "estimateStd": 0.0,
       "compWeights": [
-        0.5973,
-        0.2754,
-        0.0667,
-        0.0398,
-        0.0208
+        0.3768,
+        0.3768,
+        0.1791,
+        0.0421,
+        0.0251
       ],
       "avgCompTerm": 2.0,
       "termTable": [
@@ -21746,6 +21796,40 @@
         }
       ],
       "comps": [
+        {
+          "playerId": 8479772,
+          "name": "Zack MacEwen",
+          "position": "Winger",
+          "positionGroup": "Forward",
+          "signingStatus": "UFA",
+          "contractYear": 20252026,
+          "age": 0,
+          "ufaYear": 2024,
+          "height": "76",
+          "weight": "236",
+          "shoots": "R",
+          "draftOverall": 999,
+          "draftBucket": 6,
+          "term": 2,
+          "value": 1750000,
+          "aav": 875000,
+          "capHitPct": 0.92,
+          "gp": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "ppg": 0.0,
+          "evPoints": 0,
+          "toi": 6.33,
+          "careerGP": 3,
+          "careerPoints": 0,
+          "careerEVPoints": 0,
+          "careerPPG": 0.0,
+          "careerEVPPG": 0.0,
+          "careerTOI": 6.33,
+          "careerGPPct": 3.66,
+          "seasonNo": 1
+        },
         {
           "playerId": 8478967,
           "name": "Lane Pederson",
@@ -21881,48 +21965,14 @@
           "careerTOI": 7.1,
           "careerGPPct": 23.17,
           "seasonNo": 1
-        },
-        {
-          "playerId": 8479772,
-          "name": "Zack MacEwen",
-          "position": "Winger",
-          "positionGroup": "Forward",
-          "signingStatus": "UFA",
-          "contractYear": 20252026,
-          "age": 29,
-          "ufaYear": 2024,
-          "height": "76",
-          "weight": "236",
-          "shoots": "R",
-          "draftOverall": 999,
-          "draftBucket": 6,
-          "term": 2,
-          "value": 1750000,
-          "aav": 875000,
-          "capHitPct": 0.92,
-          "gp": 3,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "ppg": 0.0,
-          "evPoints": 0,
-          "toi": 6.33,
-          "careerGP": 3,
-          "careerPoints": 0,
-          "careerEVPoints": 0,
-          "careerPPG": 0.0,
-          "careerEVPPG": 0.0,
-          "careerTOI": 6.33,
-          "careerGPPct": 3.66,
-          "seasonNo": 1
         }
       ],
       "compDistances": [
-        1.0715,
-        2.3241,
-        9.5926,
-        16.0714,
-        30.7522
+        1.0955,
+        1.0955,
+        2.3053,
+        9.8066,
+        16.4316
       ],
       "career": [
         {
@@ -21947,6 +21997,18 @@
         }
       ],
       "compCareers": {
+        "8479772": [
+          {
+            "season": 20252026,
+            "age": 0,
+            "gp": 3,
+            "points": 0,
+            "ppg": 0.0,
+            "evPoints": 0,
+            "evPPG": 0.0,
+            "toi": 6.33
+          }
+        ],
         "8478967": [
           {
             "season": 20252026,
@@ -22033,18 +22095,6 @@
             "evPoints": 0,
             "evPPG": 0.0,
             "toi": 8.8
-          }
-        ],
-        "8479772": [
-          {
-            "season": 20252026,
-            "age": 29,
-            "gp": 3,
-            "points": 0,
-            "ppg": 0.0,
-            "evPoints": 0,
-            "evPPG": 0.0,
-            "toi": 6.33
           }
         ]
       },

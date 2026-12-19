@@ -11,6 +11,8 @@ import arviz as az
 import numpy as np
 import pandas as pd
 import pymc as pm
+import time
+
 import requests
 from sklearn.neighbors import NearestNeighbors
 from sklearn.preprocessing import StandardScaler
@@ -142,6 +144,32 @@ _SLOW_FEATURES = {"ctd_gamesPlayed", "pct_gp"}
 # "Unsupported request (...)".
 NHL_PAGE_SIZE = 100
 _NHL_SESSION = requests.Session()  # reuse one connection across ~460 page requests
+_NHL_REQUEST_GAP = 0.5   # seconds between requests; the API returns 429 if hit faster
+_NHL_MAX_TRIES = 6
+
+
+def _nhl_get(url: str, params: dict) -> dict:
+    """GET one page, pacing requests and backing off on 429 / 5xx."""
+    for attempt in range(_NHL_MAX_TRIES):
+        time.sleep(_NHL_REQUEST_GAP)
+        try:
+            resp = _NHL_SESSION.get(url, params=params, timeout=30)
+        except requests.RequestException as e:
+            err = str(e)
+        else:
+            if resp.status_code < 400:
+                return resp.json()
+            err = f"HTTP {resp.status_code}"
+            if resp.status_code != 429 and resp.status_code < 500:
+                raise RuntimeError(f"{err}: {resp.text[:200]}")
+        wait = min(15 * 2 ** attempt, 120)
+        try:
+            wait = max(wait, int(resp.headers.get("Retry-After", 0)))
+        except (NameError, ValueError):
+            pass
+        print(f"  NHL API {err}; retrying in {wait}s", file=sys.stderr)
+        time.sleep(wait)
+    raise RuntimeError(f"NHL API still failing after {_NHL_MAX_TRIES} tries ({err})")
 _NHL_SORTS = {
     "summary": '[{"property":"points","direction":"DESC"},'
                '{"property":"gamesPlayed","direction":"ASC"},'
@@ -165,10 +193,7 @@ def _fetch_nhl_season(base_url: str, season) -> list:
             "limit": NHL_PAGE_SIZE,
             "cayenneExp": f"gameTypeId=2 and seasonId<={season} and seasonId>={season}",
         }
-        resp = _NHL_SESSION.get(base_url, params=params, timeout=30)
-        if resp.status_code >= 400:
-            raise RuntimeError(f"HTTP {resp.status_code}: {resp.text[:200]}")
-        payload = resp.json()
+        payload = _nhl_get(base_url, params)
         page = payload.get("data", [])
         rows.extend(page)
         start += len(page)
@@ -178,14 +203,16 @@ def _fetch_nhl_season(base_url: str, season) -> list:
 
 def _fetch_nhl(base_url: str, seasons: list) -> pd.DataFrame:
     """Fetch data from NHL API across multiple seasons."""
-    all_rows = []
+    all_rows, failed = [], []
     for season in seasons:
         try:
             all_rows.extend(_fetch_nhl_season(base_url, season))
         except Exception as e:
             print(f"  Warning: season {season} — {e}", file=sys.stderr)
-    if not all_rows:
-        raise RuntimeError(f"NHL API returned no rows from {base_url}; see warnings above")
+            failed.append(season)
+    if failed:
+        # Don't build comps from a partial history; keep the last good data live.
+        raise RuntimeError(f"NHL API failed for seasons {failed} at {base_url}")
     return pd.DataFrame(all_rows)
 
 

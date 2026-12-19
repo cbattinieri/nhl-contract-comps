@@ -96,22 +96,60 @@ IDW_EPSILON = 1e-6
 # ---------------------------------------------------------------------------
 # DATA FETCHING
 # ---------------------------------------------------------------------------
-NHL_STATS_URL = "https://api.nhle.com/stats/rest/en/skater/summary?sort=points&limit=-1&cayenneExp=seasonId="
-NHL_BIOS_URL = "https://api.nhle.com/stats/rest/en/skater/bios?limit=-1&cayenneExp=seasonId="
+NHL_STATS_URL = "https://api.nhle.com/stats/rest/en/skater/summary"
+NHL_BIOS_URL = "https://api.nhle.com/stats/rest/en/skater/bios"
+
+# The NHL stats API (since mid-Dec 2026) only accepts the exact query shape
+# NHL.com itself sends: isAggregate/isGame flags, a JSON sort list, start/limit
+# paging with limit <= 100 (limit=-1 is rejected), and cayenneExp written as
+# "gameTypeId=2 and seasonId<=X and seasonId>=X". Anything else returns 400
+# "Unsupported request (...)".
+NHL_PAGE_SIZE = 100
+_NHL_SESSION = requests.Session()  # reuse one connection across ~460 page requests
+_NHL_SORTS = {
+    "summary": '[{"property":"points","direction":"DESC"},'
+               '{"property":"gamesPlayed","direction":"ASC"},'
+               '{"property":"playerId","direction":"ASC"}]',
+    "bios": '[{"property":"lastName","direction":"ASC_CI"},'
+            '{"property":"skaterFullName","direction":"ASC_CI"},'
+            '{"property":"playerId","direction":"ASC"}]',
+}
 
 
-def fetch_nhl_data(base_url: str, seasons: list[str]) -> pd.DataFrame:
+def _fetch_nhl_season(base_url: str, season) -> list:
+    """Fetch every regular-season row for one season, 100 rows per page."""
+    sort = _NHL_SORTS[base_url.rstrip("/").rsplit("/", 1)[-1]]
+    rows, start = [], 0
+    while True:
+        params = {
+            "isAggregate": "false",
+            "isGame": "false",
+            "sort": sort,
+            "start": start,
+            "limit": NHL_PAGE_SIZE,
+            "cayenneExp": f"gameTypeId=2 and seasonId<={season} and seasonId>={season}",
+        }
+        resp = _NHL_SESSION.get(base_url, params=params, timeout=30)
+        if resp.status_code >= 400:
+            raise RuntimeError(f"HTTP {resp.status_code}: {resp.text[:200]}")
+        payload = resp.json()
+        page = payload.get("data", [])
+        rows.extend(page)
+        start += len(page)
+        if not page or start >= payload.get("total", 0):
+            return rows
+
+
+def fetch_nhl_data(base_url: str, seasons: list) -> pd.DataFrame:
     """Fetch data from NHL API across multiple seasons."""
     all_rows = []
     for season in seasons:
-        url = f"{base_url}{season}%20and%20gameTypeId=2"
         try:
-            resp = requests.get(url, timeout=30)
-            resp.raise_for_status()
-            data = resp.json().get("data", [])
-            all_rows.extend(data)
+            all_rows.extend(_fetch_nhl_season(base_url, season))
         except Exception as e:
             print(f"  Warning: season {season} – {e}", file=sys.stderr)
+    if not all_rows:
+        raise RuntimeError(f"NHL API returned no rows from {base_url}; see warnings above")
     return pd.DataFrame(all_rows)
 
 
